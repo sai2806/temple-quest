@@ -95,6 +95,22 @@
       },
       "rating": 4.4,
       "reviews": 267
+    },
+    {
+      "id": 7,
+      "name": "Gandimaisamma Temple",
+      "city": "Hyderabad",
+      "latitude": 17.3151204,
+      "longitude": 78.6743536,
+      "image": "/public/gandi-maisamma-temple.avif",
+      "description": "An ancient temple with fascinating history and active spiritual practices.",
+      "features": {
+        "dresscode": true,
+        "coconutcracking": false,
+        "pradaksihna": true
+      },
+      "rating": 4.4,
+      "reviews": 267
     }
   ]
 }
